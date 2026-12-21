@@ -1,0 +1,9 @@
+id,name,department,salary,city,age,gender,joiningDate
+1,Arun,Sales,30000,Chennai,25,male,12/12/2026
+2,Priya,HR,45000,Chennai,28,female,08/05/2025
+3,Rahul,IT,60000,Bangalore,24,male,24/08/2023
+4,Divya,IT,75000,Chennai,32,female,22/07/2021
+5,Karthik,Finance,90000,Mumbai,35,male,22/07/2021
+6,Meena,Sales,52000,Bangalore,26,female,12/12/2026
+7,Suresh,IT,68000,Chennai,29,male,24/08/2023
+8,Anitha,HR,48000,Mumbai,35,female,08/05/2025
