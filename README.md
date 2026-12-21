@@ -137,21 +137,3 @@ Project Status: Completed
 
 Tools: Python, VS Code, Jupyter Notebook, Git, and GitHub.
 
----------------------------------
-my project folder structure
--------------------------------
-Employee_Data_Analysis/
-│
-├── employee.csv
-├── clean_data.csv
-├── employee_analysis.ipynb
-├── README.md
-├── requirements.txt
-│
-└── reports/
-    └── figures/
-        ├── bar_chart.png
-        ├── histogram.png
-        ├── scatter_plot.png
-        ├── line_chart.png
-        └── box_plot.png
