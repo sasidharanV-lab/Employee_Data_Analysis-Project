@@ -137,21 +137,40 @@ Project Status: Completed
 
 Tools: Python, VS Code, Jupyter Notebook, Git, and GitHub.
 
----------------------------------
-my project folder structure
--------------------------------
-Employee_Data_Analysis/
-│
-├── employee.csv
-├── clean_data.csv
-├── employee_analysis.ipynb
-├── README.md
-├── requirements.txt
-│
-└── reports/
-    └── figures/
-        ├── bar_chart.png
-        ├── histogram.png
-        ├── scatter_plot.png
-        ├── line_chart.png
-        └── box_plot.png
+How to Run This Project
+1. Clone the GitHub Repository
+bash
+git clone https://github.com/sasidharanV-lab/Employee_Data_Analysis-Project.git
+
+2. Open the Project Folder
+bash
+cd Employee_Data_Analysis-Project
+
+3. Install Required Libraries
+bash
+pip install -r requirements.txt
+
+4. Open Jupyter Notebook
+bash
+jupyter notebook
+
+5. Run the Notebook
+Open employee_analysis.ipynb.
+Select the Python kernel.
+Execute each cell using Shift + Enter.
+View the analysis results and visualisations.
+6. View the HTML Report
+
+Open employee_analysis.html in your web browser.
+
+Project Output
+
+The project generates:
+
+Cleaned employee dataset (clean_data.csv).
+Employee analysis notebook (employee_analysis.ipynb).
+HTML report (employee_analysis.html).
+Five visualisation charts inside reports/figures/.
+Technologies Used
+
+Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook and GitHub.
